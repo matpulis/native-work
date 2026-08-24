@@ -1,0 +1,3503 @@
+{
+  "Button": {
+    "props": [
+      {
+        "name": "variant",
+        "required": false,
+        "type": "'primary' | 'secondary' | 'outline' | 'ghost' | 'destructive'",
+        "description": "",
+        "default": "'primary'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "'xs' | 'sm' | 'md' | 'lg' | 'xl'",
+        "description": "",
+        "default": "'md'"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "loading",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "fullWidth",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "rounded",
+        "required": false,
+        "type": "'none' | 'sm' | 'md' | 'lg' | 'full'",
+        "description": "",
+        "default": "'md'"
+      },
+      {
+        "name": "type",
+        "required": false,
+        "type": "'button' | 'submit' | 'reset'",
+        "description": "",
+        "default": "'button'"
+      },
+      {
+        "name": "iconOnly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      }
+    ],
+    "emits": [
+      {
+        "name": "click",
+        "payload": "event: MouseEvent",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "RouterTransition": {
+    "props": [
+      {
+        "name": "duration",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "400"
+      },
+      {
+        "name": "background",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'#030712'"
+      }
+    ],
+    "emits": [],
+    "slots": []
+  },
+  "ActionSheet": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "Overrides where the overlay teleports to. Defaults to the nearest portal target, then <body>.",
+        "default": "undefined"
+      },
+      {
+        "name": "mode",
+        "required": false,
+        "type": "'full' | 'content'",
+        "description": "",
+        "default": "'full'"
+      },
+      {
+        "name": "maxHeightClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'max-h-[80%]'"
+      },
+      {
+        "name": "closeThreshold",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0.5"
+      },
+      {
+        "name": "velocityThreshold",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0.5"
+      },
+      {
+        "name": "showOverlay",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "dismissible",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "snapPoints",
+        "required": false,
+        "type": "SnapPoint[]",
+        "description": "",
+        "default": "() => []"
+      },
+      {
+        "name": "initialSnapPoint",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0"
+      },
+      {
+        "name": "handleOnly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "snap",
+        "payload": "index: number",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "Dialog": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "title",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "description",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "DialogSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tone",
+        "required": false,
+        "type": "DialogTone",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "dismissible",
+        "required": false,
+        "type": "boolean",
+        "description": "Backdrop click closes it.",
+        "default": "undefined"
+      },
+      {
+        "name": "closeOnEscape",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "lockScroll",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "role",
+        "required": false,
+        "type": "'dialog' | 'alertdialog'",
+        "description": "'alertdialog' interrupts the screen reader, right for destructive confirms.",
+        "default": "'dialog'"
+      },
+      {
+        "name": "panelClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "backdropClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "zIndex",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "open",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "close",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "dismiss",
+        "payload": "-",
+        "description": "Fired when the backdrop or Escape dismissed it, before `close`."
+      }
+    ],
+    "slots": [
+      "default",
+      "description",
+      "footer",
+      "title"
+    ]
+  },
+  "DialogActions": {
+    "props": [
+      {
+        "name": "confirmLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cancelLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tone",
+        "required": false,
+        "type": "DialogTone",
+        "description": "",
+        "default": "'default', layout: 'row', showCancel: true"
+      },
+      {
+        "name": "layout",
+        "required": false,
+        "type": "'row' | 'stacked'",
+        "description": "'row' sits them side by side; 'stacked' is the iOS look for long labels.",
+        "default": "undefined"
+      },
+      {
+        "name": "loading",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "confirmDisabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "showCancel",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "confirm",
+        "payload": "]; cancel: [",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "DialogConfirm": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "title",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "message",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tone",
+        "required": false,
+        "type": "DialogTone",
+        "description": "",
+        "default": "'default', actions: 'row', showCancel: true"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "DialogSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "confirmLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cancelLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "actions",
+        "required": false,
+        "type": "'row' | 'stacked'",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "showCancel",
+        "required": false,
+        "type": "boolean",
+        "description": "Hide the cancel button to get a plain acknowledgement dialog.",
+        "default": "undefined"
+      },
+      {
+        "name": "icon",
+        "required": false,
+        "type": "Component | false",
+        "description": "Set false to drop the tone icon, or pass your own component.",
+        "default": "undefined"
+      },
+      {
+        "name": "dismissible",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "onConfirm",
+        "required": false,
+        "type": "() => unknown",
+        "description": "Runs before closing. Return a promise and the confirm button shows a spinner until it settles; reject to keep the dialog open. /",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "confirm",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "cancel",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "DialogHost": {
+    "props": [
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": []
+  },
+  "DialogPrompt": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "title",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "message",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "value",
+        "required": false,
+        "type": "string",
+        "description": "Starting text; the dialog keeps its own draft until confirmed.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema the draft must satisfy before confirm is allowed.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "multiline",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "maxlength",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "type",
+        "required": false,
+        "type": "'text' | 'email' | 'password' | 'number' | 'tel' | 'url' | 'search'",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tone",
+        "required": false,
+        "type": "DialogTone",
+        "description": "",
+        "default": "'default', actions: 'row', type: 'text'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "DialogSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "confirmLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cancelLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "actions",
+        "required": false,
+        "type": "'row' | 'stacked'",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "dismissible",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "onConfirm",
+        "required": false,
+        "type": "(value: string) => unknown",
+        "description": "Return a promise to keep the spinner up until it settles.",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "open: boolean",
+        "description": ""
+      },
+      {
+        "name": "confirm",
+        "payload": "value: string",
+        "description": ""
+      },
+      {
+        "name": "cancel",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "DialogProvider": {
+    "props": [
+      {
+        "name": "config",
+        "required": false,
+        "type": "DialogOverrides",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "DialogSize",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  },
+  "Drawer": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "teleportTo",
+        "required": false,
+        "type": "PortalTarget",
+        "description": "Overrides where the overlay teleports to. Defaults to the nearest portal target, then <body>.",
+        "default": "undefined"
+      },
+      {
+        "name": "side",
+        "required": false,
+        "type": "DrawerSide",
+        "description": "",
+        "default": "'left'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'85%'"
+      },
+      {
+        "name": "closeThreshold",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0.4"
+      },
+      {
+        "name": "velocityThreshold",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0.5"
+      },
+      {
+        "name": "showOverlay",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "overlayOpacity",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0.5"
+      },
+      {
+        "name": "dismissible",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "closeOnEscape",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "enableEdgeSwipe",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "edgeSwipeWidth",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "24"
+      },
+      {
+        "name": "enableDragToClose",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "lockScroll",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "rounded",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "panelClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "overlayClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "zIndex",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "50"
+      },
+      {
+        "name": "duration",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "300"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "open",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "close",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "Calendar": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "CalendarValue",
+        "description": "YYYY-MM-DD, or a [start, end] tuple when `range` is set.",
+        "default": "undefined"
+      },
+      {
+        "name": "range",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "min",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "max",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabledDate",
+        "required": false,
+        "type": "(date: Date) => boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "locale",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "weekStart",
+        "required": false,
+        "type": "0 | 1",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "showToday",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "longPressDelay",
+        "required": false,
+        "type": "number",
+        "description": "Hold this long on a day to start dragging a range.",
+        "default": "280"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: CalendarValue",
+        "description": ""
+      },
+      {
+        "name": "select",
+        "payload": "value: CalendarValue",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "DatePicker": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "DateValue",
+        "description": "YYYY-MM-DD, or a [start, end] tuple when `range` is set.",
+        "default": "undefined"
+      },
+      {
+        "name": "range",
+        "required": false,
+        "type": "boolean",
+        "description": "Long-press and drag a day to sweep a range; tap either end to move it.",
+        "default": "undefined"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Select a date'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "min",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "max",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabledDate",
+        "required": false,
+        "type": "(date: Date) => boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "locale",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "weekStart",
+        "required": false,
+        "type": "0 | 1",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "presentation",
+        "required": false,
+        "type": "'sheet' | 'inline'",
+        "description": "'sheet' opens the bottom sheet; 'inline' renders the calendar in place.",
+        "default": "'sheet'"
+      },
+      {
+        "name": "sheetTitle",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "showToday",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "displayFormat",
+        "required": false,
+        "type": "Intl.DateTimeFormatOptions",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: DateValue",
+        "description": ""
+      },
+      {
+        "name": "change",
+        "payload": "value: DateValue",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "DateTimePicker": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string",
+        "description": "YYYY-MM-DDTHH:mm",
+        "default": "undefined"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Select date and time'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "min",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "max",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabledDate",
+        "required": false,
+        "type": "(date: Date) => boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "locale",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "weekStart",
+        "required": false,
+        "type": "0 | 1",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "use24Hour",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "minuteStep",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "presentation",
+        "required": false,
+        "type": "'sheet' | 'inline'",
+        "description": "",
+        "default": "'sheet'"
+      },
+      {
+        "name": "sheetTitle",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "displayFormat",
+        "required": false,
+        "type": "Intl.DateTimeFormatOptions",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string]; change: [value: string",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "FieldShell": {
+    "props": [
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "inputId",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "labelId",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "messageId",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "layout",
+        "required": false,
+        "type": "'stacked' | 'inline'",
+        "description": "'inline' puts the control beside the label, the way a settings row reads.",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default",
+      "trailing"
+    ]
+  },
+  "Form": {
+    "props": [
+      {
+        "name": "form",
+        "required": false,
+        "type": "FormApi",
+        "description": "Bring your own controller from useForm(), or let <Form> create one.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "initialValues",
+        "required": false,
+        "type": "FormValues",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "submit",
+        "payload": "values: FormValues",
+        "description": ""
+      },
+      {
+        "name": "error",
+        "payload": "errors: Record<string, string | undefined>",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "FormsProvider": {
+    "props": [
+      {
+        "name": "config",
+        "required": false,
+        "type": "FormsOverrides",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "Shorthands for the two knobs that get changed most.",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  },
+  "PickerSheet": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "boolean",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "title",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cancelLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Cancel', confirmLabel: 'Done', clearLabel: 'Clear', clearable: false"
+      },
+      {
+        "name": "confirmLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearLabel",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "confirm",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "cancel",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "clear",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "PinInput": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "length",
+        "required": false,
+        "type": "number",
+        "description": "Total cells. Ignored when `groups` is given.",
+        "default": "6"
+      },
+      {
+        "name": "groups",
+        "required": false,
+        "type": "number[]",
+        "description": "Cells per group: [3, 3] renders ___-___, [2, 2, 2] renders __-__-__.",
+        "default": "undefined"
+      },
+      {
+        "name": "separator",
+        "required": false,
+        "type": "string",
+        "description": "Rendered between groups. Pass '' to leave a plain gap.",
+        "default": "'-'"
+      },
+      {
+        "name": "mode",
+        "required": false,
+        "type": "PinMode",
+        "description": "",
+        "default": "'numeric'"
+      },
+      {
+        "name": "allow",
+        "required": false,
+        "type": "RegExp",
+        "description": "Characters to keep, overriding `mode` entirely.",
+        "default": "undefined"
+      },
+      {
+        "name": "uppercase",
+        "required": false,
+        "type": "boolean",
+        "description": "Letters are upper-cased by default; numeric codes are unaffected.",
+        "default": "true"
+      },
+      {
+        "name": "mask",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "maskChar",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'•'"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "Shown in empty cells.",
+        "default": "''"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cellWidth",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "cellHeight",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "gap",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "minCellWidth",
+        "required": false,
+        "type": "number",
+        "description": "Cells shrink to fit the available width, but never below this.",
+        "default": "16"
+      },
+      {
+        "name": "autofocus",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "readonly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "autocomplete",
+        "required": false,
+        "type": "string",
+        "description": "iOS and Android fill SMS codes into this.",
+        "default": "'one-time-code'"
+      },
+      {
+        "name": "hapticOnComplete",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string",
+        "description": ""
+      },
+      {
+        "name": "complete",
+        "payload": "value: string",
+        "description": "Fired once the last cell is filled."
+      },
+      {
+        "name": "focus",
+        "payload": "event: FocusEvent",
+        "description": ""
+      },
+      {
+        "name": "blur",
+        "payload": "event: FocusEvent",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "cell",
+      "separator"
+    ]
+  },
+  "Radio": {
+    "props": [
+      {
+        "name": "value",
+        "required": true,
+        "type": "RadioValue",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  },
+  "RadioGroup": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "RadioValue",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "options",
+        "required": false,
+        "type": "RadioOption[]",
+        "description": "Declarative options, or put <Radio> children in the default slot instead.",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "RadioVariant",
+        "description": "",
+        "default": "'list', orientation: 'vertical'"
+      },
+      {
+        "name": "orientation",
+        "required": false,
+        "type": "'vertical' | 'horizontal'",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: RadioValue",
+        "description": ""
+      },
+      {
+        "name": "change",
+        "payload": "value: RadioValue",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default"
+    ]
+  },
+  "Slider": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "SliderValue",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "range",
+        "required": false,
+        "type": "boolean",
+        "description": "Two thumbs. modelValue becomes a [from, to] tuple.",
+        "default": "false"
+      },
+      {
+        "name": "min",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0"
+      },
+      {
+        "name": "max",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "100"
+      },
+      {
+        "name": "step",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "1"
+      },
+      {
+        "name": "minRange",
+        "required": false,
+        "type": "number",
+        "description": "Smallest gap allowed between the two thumbs in range mode.",
+        "default": "0"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "marks",
+        "required": false,
+        "type": "SliderMark[]",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "snapToMarks",
+        "required": false,
+        "type": "boolean",
+        "description": "Land on marks instead of step increments.",
+        "default": "undefined"
+      },
+      {
+        "name": "showMarkLabels",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "showValue",
+        "required": false,
+        "type": "boolean",
+        "description": "Show the current value beside the label.",
+        "default": "undefined"
+      },
+      {
+        "name": "formatValue",
+        "required": false,
+        "type": "(value: number) => string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tooltip",
+        "required": false,
+        "type": "'never' | 'active' | 'always'",
+        "description": "",
+        "default": "'active'"
+      },
+      {
+        "name": "trackColor",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "fillColor",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "thumbColor",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hapticOnStep",
+        "required": false,
+        "type": "boolean",
+        "description": "Tick on every step crossed while dragging.",
+        "default": "false"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: SliderValue",
+        "description": ""
+      },
+      {
+        "name": "change",
+        "payload": "value: SliderValue",
+        "description": ""
+      },
+      {
+        "name": "start",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "end",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "TextArea": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "rows",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "3"
+      },
+      {
+        "name": "autoGrow",
+        "required": false,
+        "type": "boolean",
+        "description": "Grow with the content up to maxRows, then scroll.",
+        "default": "true"
+      },
+      {
+        "name": "maxRows",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "8"
+      },
+      {
+        "name": "maxlength",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "counter",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "readonly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "resize",
+        "required": false,
+        "type": "'none' | 'vertical'",
+        "description": "",
+        "default": "'none'"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string",
+        "description": ""
+      },
+      {
+        "name": "focus",
+        "payload": "event: FocusEvent",
+        "description": ""
+      },
+      {
+        "name": "blur",
+        "payload": "event: FocusEvent",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "TextField": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string | number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "type",
+        "required": false,
+        "type": "'text' | 'email' | 'password' | 'number' | 'tel' | 'url' | 'search'",
+        "description": "",
+        "default": "'text'"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revealable",
+        "required": false,
+        "type": "boolean",
+        "description": "Adds the show/hide eye for password fields.",
+        "default": "undefined"
+      },
+      {
+        "name": "maxlength",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "counter",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "autocomplete",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "inputmode",
+        "required": false,
+        "type": "'text' | 'numeric' | 'decimal' | 'tel' | 'email' | 'url' | 'search'",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "enterkeyhint",
+        "required": false,
+        "type": "'enter' | 'done' | 'go' | 'next' | 'search' | 'send'",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "readonly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "autofocus",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string | number",
+        "description": ""
+      },
+      {
+        "name": "focus",
+        "payload": "event: FocusEvent",
+        "description": ""
+      },
+      {
+        "name": "blur",
+        "payload": "event: FocusEvent",
+        "description": ""
+      },
+      {
+        "name": "enter",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "prefix",
+      "suffix"
+    ]
+  },
+  "TimePicker": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string",
+        "description": "HH:mm, 24-hour, regardless of how it is displayed.",
+        "default": "undefined"
+      },
+      {
+        "name": "placeholder",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Select a time'"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "variant",
+        "required": false,
+        "type": "ControlVariant",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "use24Hour",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "minuteStep",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "locale",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "presentation",
+        "required": false,
+        "type": "'sheet' | 'inline'",
+        "description": "",
+        "default": "'sheet'"
+      },
+      {
+        "name": "sheetTitle",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "clearable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "displayFormat",
+        "required": false,
+        "type": "Intl.DateTimeFormatOptions",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string]; change: [value: string",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "TimeWheel": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "string",
+        "description": "HH:mm, 24-hour.",
+        "default": "undefined"
+      },
+      {
+        "name": "use24Hour",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "minuteStep",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "locale",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: string]; change: [value: string",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "ToggleSwitch": {
+    "props": [
+      {
+        "name": "name",
+        "required": false,
+        "type": "string",
+        "description": "Binds the control to a <Form> by key. Without it the control is standalone.",
+        "default": "undefined"
+      },
+      {
+        "name": "schema",
+        "required": false,
+        "type": "ZodType",
+        "description": "Zod schema for this one field. Works standalone or inside a form.",
+        "default": "undefined"
+      },
+      {
+        "name": "label",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "hint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "error",
+        "required": false,
+        "type": "string",
+        "description": "Externally controlled error, wins over validation.",
+        "default": "undefined"
+      },
+      {
+        "name": "required",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "validateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "revalidateOn",
+        "required": false,
+        "type": "ValidateTrigger",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "modelValue",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "ControlSize",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "layout",
+        "required": false,
+        "type": "'inline' | 'stacked'",
+        "description": "'inline' is the settings-row layout; 'stacked' puts the switch under the label.",
+        "default": "'inline'"
+      },
+      {
+        "name": "onColor",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "offColor",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: boolean]; change: [value: boolean",
+        "description": ""
+      }
+    ],
+    "slots": []
+  },
+  "Heading": {
+    "props": [
+      {
+        "name": "variant",
+        "required": false,
+        "type": "VariantToken",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "weight",
+        "required": false,
+        "type": "WeightToken | number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "color",
+        "required": false,
+        "type": "ColorToken | (string & {})",
+        "description": "A color token, or any raw CSS color for one-offs.",
+        "default": "undefined"
+      },
+      {
+        "name": "family",
+        "required": false,
+        "type": "FontToken",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "number",
+        "description": "Size in px before `scale` is applied.",
+        "default": "undefined"
+      },
+      {
+        "name": "leading",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tracking",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "align",
+        "required": false,
+        "type": "TextAlign",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "transform",
+        "required": false,
+        "type": "TextTransform",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "wrap",
+        "required": false,
+        "type": "TextWrap",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "italic",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "numeric",
+        "required": false,
+        "type": "boolean",
+        "description": "Tabular figures, keeps numbers from shifting as they change.",
+        "default": "undefined"
+      },
+      {
+        "name": "truncate",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "lines",
+        "required": false,
+        "type": "number",
+        "description": "Clamp to N lines. Takes precedence over `truncate`.",
+        "default": "undefined"
+      },
+      {
+        "name": "selectable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "level",
+        "required": false,
+        "type": "1 | 2 | 3 | 4 | 5 | 6",
+        "description": "",
+        "default": "1"
+      },
+      {
+        "name": "as",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  },
+  "PullToRefresh": {
+    "props": [
+      {
+        "name": "onRefresh",
+        "required": false,
+        "type": "(done: () => void) => unknown",
+        "description": "Refresh handler. Either return a promise, or declare a `done` parameter and call it when finished. Also bindable as @refresh. /",
+        "default": "undefined"
+      },
+      {
+        "name": "refreshing",
+        "required": false,
+        "type": "boolean",
+        "description": "Controlled refreshing state, `v-model:refreshing`. Set it true to refresh programmatically.",
+        "default": "undefined"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "edge",
+        "required": false,
+        "type": "PullEdge",
+        "description": "Pull down from the top, or up from the bottom (load-more).",
+        "default": "'top'"
+      },
+      {
+        "name": "mode",
+        "required": false,
+        "type": "PullMode",
+        "description": "'content' pushes the list down with the finger, 'overlay' floats the indicator over it.",
+        "default": "'content'"
+      },
+      {
+        "name": "threshold",
+        "required": false,
+        "type": "number",
+        "description": "Distance (px) at which the pull arms.",
+        "default": "64"
+      },
+      {
+        "name": "maxPull",
+        "required": false,
+        "type": "number",
+        "description": "Hard ceiling for the damped pull distance.",
+        "default": "180"
+      },
+      {
+        "name": "resistance",
+        "required": false,
+        "type": "number",
+        "description": "0-1: lower drags heavier.",
+        "default": "1"
+      },
+      {
+        "name": "holdDistance",
+        "required": false,
+        "type": "number",
+        "description": "Where the indicator rests while refreshing. Defaults to `threshold`.",
+        "default": "undefined"
+      },
+      {
+        "name": "activationDistance",
+        "required": false,
+        "type": "number",
+        "description": "Pointer travel before the gesture is claimed from the scroller.",
+        "default": "3"
+      },
+      {
+        "name": "snapDuration",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "320"
+      },
+      {
+        "name": "minDuration",
+        "required": false,
+        "type": "number",
+        "description": "Minimum time the spinner stays up, so quick refreshes don't flash.",
+        "default": "500"
+      },
+      {
+        "name": "timeout",
+        "required": false,
+        "type": "number",
+        "description": "Safety net (ms) if the handler never settles. 0 disables.",
+        "default": "15000"
+      },
+      {
+        "name": "indicatorSize",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "44"
+      },
+      {
+        "name": "spinnerSize",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "22"
+      },
+      {
+        "name": "showLabel",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "pullText",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Pull to refresh'"
+      },
+      {
+        "name": "releaseText",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Release to refresh'"
+      },
+      {
+        "name": "refreshingText",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "'Refreshing...'"
+      },
+      {
+        "name": "hapticOnArm",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "lockOverscroll",
+        "required": false,
+        "type": "boolean",
+        "description": "Suppress the browser's own overscroll bounce while pulling.",
+        "default": "true"
+      },
+      {
+        "name": "scroller",
+        "required": false,
+        "type": "HTMLElement | null",
+        "description": "Scrollable element to watch. Defaults to the nearest scrollable ancestor (or the window).",
+        "default": "null"
+      },
+      {
+        "name": "containerClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "indicatorClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "spinnerClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:refreshing",
+        "payload": "value: boolean",
+        "description": ""
+      },
+      {
+        "name": "pull",
+        "payload": "payload: { distance: number; progress: number }",
+        "description": ""
+      },
+      {
+        "name": "armed",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "start",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "end",
+        "payload": "-",
+        "description": ""
+      },
+      {
+        "name": "cancel",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default",
+      "indicator"
+    ]
+  },
+  "Reorder": {
+    "props": [
+      {
+        "name": "modelValue",
+        "required": true,
+        "type": "T[]",
+        "description": "",
+        "default": "-"
+      },
+      {
+        "name": "disabled",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "handleOnly",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "false"
+      },
+      {
+        "name": "pressDelay",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "200"
+      },
+      {
+        "name": "animationDuration",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "250"
+      },
+      {
+        "name": "itemKey",
+        "required": false,
+        "type": "string | ((item: T, index: number) => string | number)",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "disabledIndices",
+        "required": false,
+        "type": "number[]",
+        "description": "Indices that can't be picked up or crossed. Prefer `disabledItem` for filtered lists.",
+        "default": "undefined"
+      },
+      {
+        "name": "disabledItem",
+        "required": false,
+        "type": "(item: T, index: number) => boolean",
+        "description": "Predicate form of `disabledIndices`, survives filtering and sorting.",
+        "default": "undefined"
+      },
+      {
+        "name": "itemClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "activeClass",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "''"
+      },
+      {
+        "name": "placeholderClass",
+        "required": false,
+        "type": "string",
+        "description": "Styles the gap the lifted item left behind. Rendered when set, or when #placeholder is used.",
+        "default": "''"
+      },
+      {
+        "name": "containerClass",
+        "required": false,
+        "type": "string",
+        "description": "Extra classes for the list container, e.g. a flex row when axis is x.",
+        "default": "''"
+      },
+      {
+        "name": "axis",
+        "required": false,
+        "type": "'y' | 'x'",
+        "description": "",
+        "default": "'y'"
+      },
+      {
+        "name": "liftScale",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "1.02"
+      },
+      {
+        "name": "liftShadow",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "liftRotate",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "0"
+      },
+      {
+        "name": "liftOpacity",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "1"
+      },
+      {
+        "name": "hapticOnLift",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "hapticOnSwap",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "clampToBounds",
+        "required": false,
+        "type": "boolean",
+        "description": "Keep the lifted item inside the list, or inside its pinned neighbours.",
+        "default": "true"
+      },
+      {
+        "name": "autoScroll",
+        "required": false,
+        "type": "boolean",
+        "description": "Scroll the nearest scrollable ancestor when dragging near its edge.",
+        "default": "true"
+      },
+      {
+        "name": "scrollThreshold",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "64"
+      },
+      {
+        "name": "scrollSpeed",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "14"
+      },
+      {
+        "name": "scrollContainer",
+        "required": false,
+        "type": "HTMLElement | null",
+        "description": "",
+        "default": "null"
+      },
+      {
+        "name": "cancelOnEscape",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "keyboard",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "true"
+      },
+      {
+        "name": "itemLabel",
+        "required": false,
+        "type": "(item: T, index: number) => string",
+        "description": "Used for screen-reader announcements. Defaults to \"Item N\".",
+        "default": "undefined"
+      },
+      {
+        "name": "keyboardHint",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "beforeReorder",
+        "required": false,
+        "type": "(payload: { from: number; to: number; items: T[]; }) => boolean | Promise<boolean>",
+        "description": "Return false (or a promise of it) to reject the drop and snap back.",
+        "default": "undefined"
+      }
+    ],
+    "emits": [
+      {
+        "name": "update:modelValue",
+        "payload": "value: T[]",
+        "description": ""
+      },
+      {
+        "name": "reorder",
+        "payload": "payload: { from: number; to: number; items: T[] }",
+        "description": ""
+      },
+      {
+        "name": "target-change",
+        "payload": "payload: { from: number; to: number }",
+        "description": ""
+      },
+      {
+        "name": "start",
+        "payload": "index: number",
+        "description": ""
+      },
+      {
+        "name": "cancel",
+        "payload": "index: number",
+        "description": ""
+      },
+      {
+        "name": "end",
+        "payload": "-",
+        "description": ""
+      }
+    ],
+    "slots": [
+      "default",
+      "placeholder"
+    ]
+  },
+  "Text": {
+    "props": [
+      {
+        "name": "variant",
+        "required": false,
+        "type": "VariantToken",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "weight",
+        "required": false,
+        "type": "WeightToken | number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "color",
+        "required": false,
+        "type": "ColorToken | (string & {})",
+        "description": "A color token, or any raw CSS color for one-offs.",
+        "default": "undefined"
+      },
+      {
+        "name": "family",
+        "required": false,
+        "type": "FontToken",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "size",
+        "required": false,
+        "type": "number",
+        "description": "Size in px before `scale` is applied.",
+        "default": "undefined"
+      },
+      {
+        "name": "leading",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "tracking",
+        "required": false,
+        "type": "number",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "align",
+        "required": false,
+        "type": "TextAlign",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "transform",
+        "required": false,
+        "type": "TextTransform",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "wrap",
+        "required": false,
+        "type": "TextWrap",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "italic",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "numeric",
+        "required": false,
+        "type": "boolean",
+        "description": "Tabular figures, keeps numbers from shifting as they change.",
+        "default": "undefined"
+      },
+      {
+        "name": "truncate",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "lines",
+        "required": false,
+        "type": "number",
+        "description": "Clamp to N lines. Takes precedence over `truncate`.",
+        "default": "undefined"
+      },
+      {
+        "name": "selectable",
+        "required": false,
+        "type": "boolean",
+        "description": "",
+        "default": "undefined"
+      },
+      {
+        "name": "as",
+        "required": false,
+        "type": "string",
+        "description": "",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  },
+  "TypographyProvider": {
+    "props": [
+      {
+        "name": "config",
+        "required": false,
+        "type": "TypographyOverrides",
+        "description": "Any slice of the typography config.",
+        "default": "undefined"
+      },
+      {
+        "name": "scale",
+        "required": false,
+        "type": "number",
+        "description": "Shorthand for config.scale, the Dynamic Type knob.",
+        "default": "undefined"
+      }
+    ],
+    "emits": [],
+    "slots": [
+      "default"
+    ]
+  }
+}

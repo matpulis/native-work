@@ -1,0 +1,13 @@
+/*
+ * Stylesheet for consumers: `import '@nativework/core/style.css'`.
+ *
+ * Preflight is deliberately left out, a component library has no business
+ * resetting the host application's styles. This ships the theme variables and
+ * only the utilities our own components actually use.
+ */
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@source "./components";

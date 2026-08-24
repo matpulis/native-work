@@ -1,0 +1,26 @@
+{
+  "name": "nativework",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Monorepo for @nativework/core and its playground.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "dev:docs": "pnpm --filter docs dev",
+    "build": "pnpm --filter @nativework/core build && pnpm --filter playground build && pnpm --filter docs build",
+    "build:lib": "pnpm --filter @nativework/core build",
+    "build:playground": "pnpm --filter playground build",
+    "build:docs": "pnpm --filter docs build",
+    "docs:api": "pnpm --filter docs api:generate",
+    "preview": "pnpm --filter playground preview",
+    "preview:docs": "pnpm --filter docs preview",
+    "typecheck": "pnpm -r typecheck",
+    "release": "pnpm --filter @nativework/core publish"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.2.5"
+    }
+  }
+}

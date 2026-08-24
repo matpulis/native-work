@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* The library is consumed from source here, so its classes must be scanned too. */
+@source "../../packages/core/src";

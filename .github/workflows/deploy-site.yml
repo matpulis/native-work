@@ -1,0 +1,73 @@
+name: Deploy site
+
+# Publishes the documentation at the root and the playground under /playground/.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # https://<user>.github.io/<repo>/
+      SITE_BASE: /${{ github.event.repository.name }}/
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm typecheck
+
+      - name: Build docs
+        env:
+          DOCS_BASE: ${{ env.SITE_BASE }}
+        run: pnpm --filter docs build
+
+      - name: Build playground
+        env:
+          PAGES_BASE: ${{ env.SITE_BASE }}playground/
+        run: pnpm --filter playground build
+
+      - name: Assemble
+        run: |
+          mkdir -p site
+          cp -r docs/.vitepress/dist/* site/
+          mkdir -p site/playground
+          cp -r playground/dist/* site/playground/
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

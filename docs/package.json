@@ -1,0 +1,25 @@
+{
+  "name": "docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Documentation site for @nativework/core.",
+  "scripts": {
+    "dev": "node scripts/generate-api.mjs && vitepress dev",
+    "build": "node scripts/generate-api.mjs && vitepress build",
+    "preview": "vitepress preview",
+    "api:generate": "node scripts/generate-api.mjs"
+  },
+  "dependencies": {
+    "@nativework/core": "workspace:*",
+    "lucide-vue-next": "^0.555.0",
+    "vue": "^3.5.24",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.1.17",
+    "vitepress": "^1.6.3"
+  }
+}
